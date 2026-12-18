@@ -136,7 +136,9 @@ def _data_dir(root: Path) -> tuple[Path, str]:
         return _configured_data_dir(plugin_data), "plugin"
     if _is_plugin(root):
         if sys.platform == "win32":
-            base = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local"))
+            # Codex sandboxes LOCALAPPDATA per command. Keep the managed runtime
+            # in the user's stable Local AppData directory across sessions.
+            base = Path.home() / "AppData" / "Local"
         elif sys.platform == "darwin":
             base = Path.home() / "Library" / "Application Support"
         else:
