@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Isolated runtime & Playwright
+.venv/
+.venv.*/
+ms-playwright/
+runtime-state.json
+.setup.lock
+
+# Generated SEO audit outputs
+*-audit/
+
+# Local credentials, env & databases
+.env
+.env.*
+.shopify-env
+*.sqlite
+*.db
+
+# OS artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "seo",
+  "displayName": "SEO Suite",
+  "version": "2.7.1",
+  "description": "Technical SEO, E-E-A-T, Schema.org (with live JSON-LD hook), GEO/AEO, and agent-readiness audits via 27 skills and 17 parallel subagents.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a full technical, on-page, Schema.org, and AI search (GEO) SEO audit on my site",
+    "Audit and generate valid Schema.org JSON-LD structured data for my pages",
+    "Check crawlability, robots.txt, XML sitemaps, security headers, and Core Web Vitals"
+  ],
+  "author": {
+    "name": "ksdev28",
+    "url": "https://github.com/ksdev28"
+  },
+  "homepage": "https://github.com/ksdev28/antigravity-seo",
+  "repository": "https://github.com/ksdev28/antigravity-seo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "seo-audit",
+    "technical-seo",
+    "schema-org",
+    "json-ld",
+    "geo",
+    "ai-search",
+    "core-web-vitals",
+    "llms-txt",
+    "webmcp"
+  ]
+}

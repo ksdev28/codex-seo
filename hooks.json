@@ -1,0 +1,16 @@
+{
+  "seo-schema-validator": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python hooks/validate-schema.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
